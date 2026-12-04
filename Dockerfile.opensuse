@@ -49,6 +49,7 @@ RUN zypper -n install \
 
 RUN pip3.13 install numpy==2.3.5
 RUN pip3.13 install foamlib
+RUN pip3.13 install fluidfoam
 RUN pip3.13 install oslo.concurrency 
 RUN pip3.13 install scikit-learn
 RUN pip3.13 install swig==4.3.0
